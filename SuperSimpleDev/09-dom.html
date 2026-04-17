@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM</title>
+  </head>
+  <body>
+    <button>hello</button>
+    <!-- 
+    For search using class. This same class can be used in CSS also. Start class name with "js-" to indicate it is used in JavaScript
+    -->
+    <button class="js-button">Second button</button>
+
+    <script>
+      // DOM - another built-in object
+      
+      /*
+      document.body.innerHTML = 'hello';
+      document.title = 'Good job!';
+      */
+
+      /*
+      console.log(document.title);
+      document.title = 'Changed';
+
+      console.log(document.body);
+      console.log(typeof document.body);
+
+      console.log(document.body.innerHTML);
+      document.body.innerHTML = '<button>Good job!</button>';
+      */
+
+      // document.querySelector() - lets us get any element from the page and put it inside JavaScript
+      console.log(document.querySelector('button'));
+      console.log(document.querySelector('button').innerHTML);
+      
+      // Every HTML element has a property .innerHTML
+      // document.querySelector('button').innerHTML = 'Changed';
+      // OR
+      document.querySelector('button')
+        .innerHTML = 'Changed';
+      // search using class
+      const buttonElement = document.querySelector('.js-button');
+      console.log(buttonElement);
+
+    </script>
+  </body>
+</html>

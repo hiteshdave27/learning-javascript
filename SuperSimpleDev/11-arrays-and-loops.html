@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Arrays and Loops</title>
+  </head>
+  <body>
+    <script>
+      // Array - List of values
+      const myArray = [10, 20, 30];
+      console.log(myArray);
+
+      console.log(myArray[0]);
+      myArray[0] = 99;
+      console.log(myArray);
+
+      // Multi line declaration
+      const myArrayMulti = [
+        100, 
+        200, 
+        300
+      ];
+      console.log(myArrayMulti);
+
+      [1, 'hello', true, { name: 'socks'}, [1, 2]]
+
+      // Array is an object
+      console.log(typeof [1, 2]);
+      console.log(Array.isArray([1, 2]));
+
+      // Arrays have properties and methods
+      console.log(myArray.length);
+
+      myArray.push(100);
+      console.log(myArray);
+
+      // Removes value from an Array. Using Index and No. of values to remove
+      myArray.splice(0, 1); 
+      console.log(myArray);
+
+    </script>
+  </body>
+</html>
