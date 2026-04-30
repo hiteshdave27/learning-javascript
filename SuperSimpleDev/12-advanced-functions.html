@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Advanced Functions</title>
+  </head>
+  <body>
+    <script>
+      
+      // Hoisting feature - we can call a function even before we create it in code.
+      // HOisting doesn't work when we create function and save it in a variable.
+      greeting();
+      function greeting() {
+        console.log('hello');
+      }
+      greeting();
+
+      /*
+      // Shortcut for writing above function
+      var greeting = function() {
+        console.log('hello');
+      };
+      */
+
+      /*
+      // Functions are also values like a number etc. SO, it can be saved in a variable.
+      const function1 = function greeting() {
+        console.log('hello2');
+      };
+      console.log(function1);
+      console.log(typeof function1);
+      function1();
+
+      // Anonymous function - A function without a name
+      // function name is not needed when assigned to a variable
+      const function11 = function() {
+        console.log('hello22');
+      };
+      console.log(function11);
+      console.log(typeof function11);
+      function11();
+
+      const object1 = {
+        num: 2,
+        fun: function greeting() {
+          console.log('hello3');
+        },
+        fun2: function() {
+          console.log('hello33');
+        }
+      };
+      object1.fun();
+      object1.fun2();
+
+      function display(param) {
+        console.log(param);
+      }
+      display(2);
+
+      // Passing a function into a another function
+      // The function which we are passing in is called a callback function or a callback.
+      function run(param) {
+        param();
+      }
+      run(function() {
+        console.log('hello4');
+      });
+      */
+
+      /*      
+      // Asynchronous Code - following line will be executed and control will be transferred to immediate next line in the code.
+      setTimeout(function() {
+        console.log('timeout');
+        console.log('timeout2');
+      }, 3000);
+      console.log('next line');
+
+      setInterval(function() {
+        console.log('interval');
+      }, 3000);
+      console.log('next line 2');
+
+      let intervalId;
+      // Start Timer
+      intervalId = setInterval(function() {
+        console.log('timeout3');
+      }, 1000);
+
+      // Stop Timer
+      setTimeout(function() {
+        clearInterval(intervalId);
+      }, 10000);
+      */
+
+      // Another way to loop - forEach
+      [
+        'make dinner',
+        'wash dishes',
+        'watch youtube'
+      ].forEach(function(value, index) {
+        if (value === 'wash dishes') {
+          return; // same as 'continue' in for loop. 'break' is not available in forEach.
+        }
+
+        console.log(index);
+        console.log(value);
+      });
+  </script>
+  </body>
+</html>
