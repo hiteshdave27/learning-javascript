@@ -10,11 +10,35 @@ const todoList = [
 ];
 
 renderTodoList();
-
+/*
 function renderTodoList() {
   let todoListHTML = '';
 
   todoList.forEach(function(todoObject, index) {
+    const { name, dueDate } = todoObject;
+
+    const html = `
+      <div>${name}</div>
+      <div>${dueDate}</div>
+      <button onclick="
+        todoList.splice(${index}, 1);
+        renderTodoList();
+      " class="delete-todo-button">Delete</button>
+    `;
+    todoListHTML += html;
+  });
+  // console.log(todoListHTML);
+
+  document.querySelector('.js-todo-list')
+    .innerHTML = todoListHTML;
+}
+*/
+
+// Using Arrow Function
+function renderTodoList() {
+  let todoListHTML = '';
+
+  todoList.forEach((todoObject, index) => {
     const { name, dueDate } = todoObject;
 
     const html = `

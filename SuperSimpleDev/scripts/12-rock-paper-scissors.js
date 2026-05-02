@@ -18,10 +18,28 @@ updateScoreElement();
 
 let isAutoPlaying = false;
 let intervalId;
-
+/*
 function autoPlay() {
     if (!isAutoPlaying ) {
         intervalId = setInterval(function() {
+        const playerMove = pickCompuerMove();
+        playGame(playerMove);
+      }, 1000);
+      isAutoPlaying = true;
+    } else {
+      clearInterval(intervalId);
+      isAutoPlaying = false;
+    }
+}
+*/
+
+//const autoPlay = () => {
+
+//};
+
+function autoPlay() {
+    if (!isAutoPlaying ) {
+        intervalId = setInterval(() => {
         const playerMove = pickCompuerMove();
         playGame(playerMove);
       }, 1000);
